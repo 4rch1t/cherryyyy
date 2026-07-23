@@ -24,7 +24,7 @@ export function HomeFooter() {
           <div className="justify-self-center">
             <div className="relative h-20 w-[220px]">
               <Image
-                src="/images/logo-full.png"
+                src="/images/brand/logo-full.png"
                 alt="Cherry+ Network"
                 fill
                 className="object-contain"

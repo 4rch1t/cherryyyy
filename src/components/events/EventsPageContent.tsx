@@ -81,7 +81,7 @@ export function EventsPageContent() {
                 className="block overflow-hidden border-[3px] border-black bg-white transition-transform duration-300 hover:-translate-y-1"
               >
                 <Image
-                  src="/images/techverse-card.png"
+                  src="/images/universes/techverse-card.png"
                   alt="Techverse poster"
                   width={860}
                   height={1080}
@@ -93,7 +93,7 @@ export function EventsPageContent() {
                 className="block overflow-hidden border-[3px] border-black bg-white transition-transform duration-300 hover:-translate-y-1"
               >
                 <Image
-                  src="/images/endeavour-card.png"
+                  src="/images/universes/endeavour-card.png"
                   alt="Endeavour poster"
                   width={860}
                   height={1080}

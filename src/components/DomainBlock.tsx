@@ -12,7 +12,7 @@ function SlantTitle({ title, align }: { title: string; align: "left" | "right" }
       <div className="slant-banner relative overflow-hidden rounded-none bg-[#dc143c] px-6 py-2 sm:px-8 sm:py-3 comic-border">
         <div className="absolute inset-0 opacity-30">
           <Image
-            src="/images/red-stripes.png"
+            src="/images/textures/red-stripes.png"
             alt=""
             fill
             className="object-cover"
@@ -57,7 +57,7 @@ export function DomainBlock({ domain }: { domain: DomainItem }) {
         <div className="hidden sm:block shrink-0 h-16 w-16">
           <div className="relative h-full w-full">
             <Image
-              src="/images/hero-float-1.png"
+              src="/images/textures/hero-float-1.png"
               alt=""
               fill
               className="object-contain"

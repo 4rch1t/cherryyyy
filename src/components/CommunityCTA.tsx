@@ -9,7 +9,7 @@ export function CommunityCTA() {
       <div className="relative mx-auto max-w-5xl overflow-hidden rounded-none border-5 border-[#fc0162] shadow-[0_0_40px_rgba(252,1,98,0.15)]">
         <div className="absolute inset-0">
           <Image
-            src="/images/red-stripes.png"
+            src="/images/textures/red-stripes.png"
             alt=""
             fill
             className="object-cover opacity-30"

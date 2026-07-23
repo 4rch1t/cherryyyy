@@ -103,7 +103,7 @@ export const previousEventGroups: PreviousEventGroup[] = [
         highlight: "‘23",
         description:
           "A high-energy event that brought tech-driven storytelling and student creativity together through memorable interactive moments.",
-        imageSrc: "/images/events-elysian.png",
+        imageSrc: "/images/events/elysian-poster.png",
         imageAlt: "Elysian '23 event poster",
         galleryHref: "/gallery#elysian-23",
       },
@@ -114,7 +114,7 @@ export const previousEventGroups: PreviousEventGroup[] = [
         highlight: "Preface",
         description:
           "The kickoff event for App Archives set the tone with sessions on color theory, UI/UX, prototyping, and design curiosity.",
-        imageSrc: "/images/events-preface.png",
+        imageSrc: "/images/events/preface-poster.png",
         imageAlt: "App Archives Preface event poster",
         galleryHref: "/gallery#app-archives",
       },
@@ -132,7 +132,7 @@ export const previousEventGroups: PreviousEventGroup[] = [
         title: "Rain Dance",
         description:
           "A crowd-first experience powered by planning, logistics, and execution that kept the energy high from start to finish.",
-        imageSrc: "/images/events-elysian.png",
+        imageSrc: "/images/events/elysian-poster.png",
         imageAlt: "Rain Dance event poster stand-in",
         galleryHref: "/gallery#ataraxia-23",
       },
@@ -142,7 +142,7 @@ export const previousEventGroups: PreviousEventGroup[] = [
         title: "301 Redirect",
         description:
           "A bold student-facing production that showcased how Endeavour shapes atmosphere, pacing, and memorable audience experiences.",
-        imageSrc: "/images/events-preface.png",
+        imageSrc: "/images/events/preface-poster.png",
         imageAlt: "301 Redirect event poster stand-in",
         galleryHref: "/gallery#301-redirect",
       },

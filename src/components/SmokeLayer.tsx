@@ -1,7 +1,7 @@
 import Image from "next/image";
 
 const HALFTONE_BURST =
-  "/images/339e21d1ed659d4f344407b5800905de62c659b2.png";
+  "/images/home/hero-halftone.png";
 
 type SmokeLayerProps = {
   variant?: "hero" | "ambient";

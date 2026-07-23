@@ -42,7 +42,7 @@ export const pillarSections = [
   {
     id: "techverse",
     title: "TECHVERSE",
-    posterSrc: "/images/techverse-card.png",
+    posterSrc: "/images/universes/techverse-card.png",
     posterAlt: "Techverse comic poster",
     accent: "techverse" as const,
     description:
@@ -56,7 +56,7 @@ export const pillarSections = [
   {
     id: "endeavour",
     title: "ENDEAVOUR",
-    posterSrc: "/images/endeavour-card.png",
+    posterSrc: "/images/universes/endeavour-card.png",
     posterAlt: "Endeavour comic poster",
     accent: "endeavour" as const,
     description:

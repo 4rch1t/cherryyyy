@@ -32,7 +32,7 @@ export function DomainSection({
             <div className="slant-banner relative overflow-hidden rounded-none bg-[#dc143c] px-6 py-3 sm:px-10 sm:py-4 comic-border">
               <div className="absolute inset-0 opacity-30">
                 <Image
-                  src="/images/red-stripes.png"
+                  src="/images/textures/red-stripes.png"
                   alt=""
                   fill
                   className="object-cover"

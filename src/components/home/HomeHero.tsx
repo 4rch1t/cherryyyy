@@ -3,9 +3,9 @@ import Link from "next/link";
 import { SmokeLayer } from "@/components/SmokeLayer";
 import { heroMarqueeItems } from "@/data/homepage";
 
-const HERO_TITLE_SRC = "/images/4023c2c80f4953492c11f5958ddf2c5957f437d9.svg";
+const HERO_TITLE_SRC = "/images/home/hero-title.svg";
 const HERO_HALFTONE_SRC =
-  "/images/339e21d1ed659d4f344407b5800905de62c659b2.png";
+  "/images/home/hero-halftone.png";
 
 export function HomeHero() {
   const repeatedItems = [...heroMarqueeItems, ...heroMarqueeItems];

@@ -19,7 +19,7 @@ export function HomeCommunityCta() {
             <div
               className="absolute inset-0 opacity-35"
               style={{
-                backgroundImage: "url('/images/cta-bg.png')",
+                backgroundImage: "url('/images/textures/cta-bg.png')",
                 backgroundSize: "cover",
                 backgroundPosition: "center",
               }}

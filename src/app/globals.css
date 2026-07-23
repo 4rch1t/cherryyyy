@@ -83,7 +83,7 @@ body {
 }
 
 .spiderweb-bg {
-  background-image: url("/images/hero-bg.png");
+  background-image: url("/images/textures/web-bg.png");
   background-size: auto;
   background-position: center center;
   background-repeat: repeat;
@@ -126,7 +126,7 @@ body {
   background-color: #0b0b0b;
   background-image:
     linear-gradient(180deg, rgba(11, 11, 11, 0.92) 0%, rgba(11, 11, 11, 0.98) 100%),
-    url("/images/hero-bg.png.png");
+    url("/images/textures/web-bg.png");
   background-position: center;
   background-repeat: repeat;
   background-size: 780px;
@@ -138,7 +138,7 @@ body {
     linear-gradient(180deg, rgba(11, 11, 11, 0.18) 0%, rgba(11, 11, 11, 0.78) 85%),
     radial-gradient(circle at center, rgba(252, 1, 98, 0.18), transparent 32%),
     linear-gradient(160deg, rgba(252, 1, 57, 0.3), transparent 50%),
-    url("/images/hero-bg.png.png");
+    url("/images/textures/web-bg.png");
   background-size: auto, auto, auto, cover;
   background-position: center;
 }
@@ -150,7 +150,7 @@ body {
 .home-card-web {
   background-image:
     linear-gradient(180deg, rgba(11, 11, 11, 0.05), rgba(11, 11, 11, 0.15)),
-    url("/images/hero-bg.png.png");
+    url("/images/textures/web-bg.png");
   background-position: center;
   background-repeat: repeat;
   background-size: 720px;

@@ -23,7 +23,7 @@ const domainGroups = [
     title: "TECHVERSE",
     description:
       "Ignite your technical prowess! Showcase skills, explore tech fields, and join a community of techies. Build, innovate, and learn alongside like-minded enthusiasts.",
-    posterSrc: "/images/techverse-card.png",
+    posterSrc: "/images/universes/techverse-card.png",
     posterAlt: "Techverse comic poster",
     items: techverseDomains,
   },
@@ -32,7 +32,7 @@ const domainGroups = [
     title: "ENDEAVOUR",
     description:
       "Endeavour is the heart of Cherry+ Network, helping members lead, create, execute, and grow through real experiences that move ideas into action.",
-    posterSrc: "/images/endeavour-card.png",
+    posterSrc: "/images/universes/endeavour-card.png",
     posterAlt: "Endeavour comic poster",
     items: endeavourDomains,
   },
@@ -108,7 +108,7 @@ export function DomainPageContent() {
                             {item.number}
                           </span>
                           <div className="overflow-hidden rounded-[18px] border border-white/10 bg-[linear-gradient(180deg,#232323_0%,#40081a_100%)] p-4 sm:p-5">
-                            <div className="mb-4 overflow-hidden border-[3px] border-black bg-[url('/images/red-stripes.png')] bg-cover bg-center px-4 py-3">
+                            <div className="mb-4 overflow-hidden border-[3px] border-black bg-[url('/images/textures/red-stripes.png')] bg-cover bg-center px-4 py-3">
                               <h3 className="font-[family-name:var(--font-inter)] text-lg font-black uppercase text-white sm:text-xl">
                                 {item.title}
                               </h3>
@@ -213,7 +213,7 @@ function DesktopSectionBanner({
         <div className="absolute left-0 top-0 h-[148px] w-[602px] overflow-hidden border-[5px] border-black bg-[linear-gradient(180deg,#fc0162_0%,#b70038_100%)] shadow-[8px_8px_0_0_rgba(0,0,0,0.45)]">
           <div
             className="absolute inset-0 opacity-35"
-            style={{ backgroundImage: "url('/images/red-stripes.png')", backgroundSize: "cover", backgroundPosition: "center" }}
+            style={{ backgroundImage: "url('/images/textures/red-stripes.png')", backgroundSize: "cover", backgroundPosition: "center" }}
           />
           <p className="absolute left-[38px] top-[22px] font-[family-name:var(--font-inter)] text-[70px] font-black uppercase leading-none text-white">
             {title}
@@ -254,7 +254,7 @@ function DesktopDomainRow({
       >
         <div
           className="absolute inset-0 opacity-35"
-          style={{ backgroundImage: "url('/images/red-stripes.png')", backgroundSize: "cover", backgroundPosition: "center" }}
+          style={{ backgroundImage: "url('/images/textures/red-stripes.png')", backgroundSize: "cover", backgroundPosition: "center" }}
         />
         <p className="relative font-[family-name:var(--font-inter)] text-[24px] font-black uppercase leading-none text-white">
           {item.title}

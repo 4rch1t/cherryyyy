@@ -29,22 +29,22 @@ function files(
 export const galleryCarouselSlides = [
   {
     id: "slide-1",
-    src: "/gallery/Caraousel/carousel1.jpg",
+    src: "/gallery/carousel/carousel1.jpg",
     alt: "Cherry+ Network group photo",
   },
   {
     id: "slide-2",
-    src: "/gallery/Caraousel/carousel4.jpeg",
+    src: "/gallery/carousel/carousel4.jpeg",
     alt: "Cherry+ Network event highlight",
   },
   {
     id: "slide-3",
-    src: "/gallery/Caraousel/carousel1.jpg",
+    src: "/gallery/carousel/carousel1.jpg",
     alt: "Cherry+ Network campus event",
   },
   {
     id: "slide-4",
-    src: "/gallery/Caraousel/carousel4.jpeg",
+    src: "/gallery/carousel/carousel4.jpeg",
     alt: "Cherry+ Network community gathering",
   },
 ];

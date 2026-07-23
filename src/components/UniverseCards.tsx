@@ -30,12 +30,12 @@ export function UniverseCards() {
       <div className="mx-auto grid max-w-7xl items-center gap-6 md:grid-cols-2 md:gap-8 lg:gap-10">
         <UniverseCard
           title="ENDEAVOUR"
-          image="/images/endeavour-card.png"
+          image="/images/universes/endeavour-card.png"
           imageOffset="-translate-y-[0.5%]"
         />
         <UniverseCard
           title="TECHVERSE"
-          image="/images/techverse-card.png"
+          image="/images/universes/techverse-card.png"
         />
       </div>
     </section>

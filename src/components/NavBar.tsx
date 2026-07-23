@@ -24,7 +24,7 @@ export function NavBar({ activeLabel }: NavBarProps) {
       <div className="mx-auto flex min-h-[84px] max-w-7xl items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
         <Link href="/" className="relative h-10 w-[150px] shrink-0 sm:h-11 sm:w-[180px]">
           <Image
-            src="/images/logo-full.png"
+            src="/images/brand/logo-full.png"
             alt="Cherry+ Network"
             fill
             className="object-contain object-left"
