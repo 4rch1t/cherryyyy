@@ -11,7 +11,7 @@ export function GallerySection({ event }: { event: GalleryEvent }) {
           title={event.title}
           highlight={event.highlight}
         />
-        <PhotoMosaic rows={event.rows} />
+        <PhotoMosaic photos={event.photos} />
       </div>
     </section>
   );
